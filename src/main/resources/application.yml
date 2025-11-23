@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bank_transfer
+    username: davidm.alrefai
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: none       # ???! ???? Flyway ?? ??????? ?? schema
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    # baseline-on-migrate: true  # ??????? ??? ??? DB ???? ????? ??? Flyway.
+
+logging:
+  level:
+    org.flywaydb.core.Flyway: INFO
+
