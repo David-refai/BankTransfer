@@ -1,7 +1,5 @@
 package entities;
 
-package com.example.banktransfer.domain;
-
 import entities.enums.TransactionStatus;
 import jakarta.persistence.*;
 import java.math.BigDecimal;
