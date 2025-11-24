@@ -1,6 +1,6 @@
-package entities;
+package org.example.banktransfer.entities;
 
-import entities.enums.TransactionStatus;
+import org.example.banktransfer.entities.enums.TransactionStatus;
 import jakarta.persistence.*;
 import java.math.BigDecimal;
 import java.time.OffsetDateTime;

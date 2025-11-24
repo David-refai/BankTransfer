@@ -1,4 +1,4 @@
-package entities;
+package org.example.banktransfer.entities;
 
 import jakarta.persistence.*;
 import lombok.Setter;

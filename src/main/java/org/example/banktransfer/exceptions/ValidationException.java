@@ -1,4 +1,4 @@
-package exceptions;
+package org.example.banktransfer.exceptions;
 
 
 public class ValidationException extends BusinessException {

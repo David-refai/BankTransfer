@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bank_transfer
+    username: davidm.alrefai
+    password: root
+
+  flyway:
+    user: davidm.alrefai
+    password: root
+    url: jdbc:postgresql://localhost:5432/bank_transfer
+    locations: sql/reset_data.sql
+
+
+    enable: true
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
